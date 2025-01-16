@@ -47,11 +47,11 @@ PROMPT2="%{$fg[green]%}%_> %{$reset_color%}"
 SPROMPT="%{$fg[red]%}correct: %R -> %r [nyae]? %{$reset_color%}"
 
 # aliases
-alias l='ls      -F --color=auto --show-control-chars -I "NTUSER.*" -I "ntuser.*"'
-alias ls='ls        --color=auto --show-control-chars -I "NTUSER.*" -I "ntuser.*"'
-alias la='ls -a  -F --color=auto --show-control-chars -I "NTUSER.*" -I "ntuser.*"'
-alias ll='ls -l  -F --color=auto --show-control-chars -I "NTUSER.*" -I "ntuser.*"'
-alias lla='ls -al -F --color=auto --show-control-chars -I "NTUSER.*" -I "ntuser.*"'
+alias l='ls      -F --color=auto'
+alias ls='ls        --color=auto'
+alias la='ls -a  -F --color=auto'
+alias ll='ls -l  -F --color=auto'
+alias lla='ls -al -F --color=auto '
 alias lmk='latexmk'
 alias lmkc='latexmk -c'
 alias objdump='objdump -M intel'
