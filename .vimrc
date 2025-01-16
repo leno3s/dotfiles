@@ -127,9 +127,9 @@ filetype indent on
 " ===============================
 " load toml
 if has('vim_starting')
-    set runtimepath+=~/.vim/dein/repos/github.com/Shougo/dein.vim
-    if dein#load_state('~/.vim/dein')
-        call dein#begin('~/.vim/dein')
+    set runtimepath+=~/.cache/dein/repos/github.com/Shougo/dein.vim/
+    if dein#load_state('~/.cache/dein')
+        call dein#begin('~/.cache/dein')
         call dein#load_toml('~/dotfiles/dein.toml', {'lazy': 0})
         call dein#load_toml('~/dotfiles/dein_lazy.toml', {'lazy': 1})
         call dein#end()
