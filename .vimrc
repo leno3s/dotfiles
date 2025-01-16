@@ -63,10 +63,8 @@ set noundofile
 " -------------------------------
 " sync clipboard
 " -------------------------------
-if !has("nvim")
-    set clipboard+=unnamed
-    set clipboard+=autoselect
-endif
+" set clipboard+=unnamed
+" set clipboard+=autoselect
 
 " -------------------------------
 " visualize space, tab, etc
