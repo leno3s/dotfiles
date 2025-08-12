@@ -84,6 +84,6 @@ endif
 
 gui
 " 透過
-autocmd vimenter * set transparency=220
-autocmd focusgained * set transparency=220
-autocmd focuslost * set transparency=200
+autocmd vimenter * set transparency=20
+autocmd focusgained * set transparency=20
+autocmd focuslost * set transparency=40
